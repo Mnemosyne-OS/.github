@@ -60,7 +60,7 @@
   <g font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif">
     <text x="440" y="152" style="fill:var(--ink)" font-size="60" font-weight="600" letter-spacing="9">MNEMOSYNE OS</text>
     <rect x="444" y="180" width="340" height="1" fill="url(#rule)"/>
-    <text x="444" y="218" style="fill:var(--kicker)" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="24" font-weight="600" letter-spacing="6">THE SOVEREIGN MEMORY OS</text>
+    <text x="444" y="218" style="fill:var(--kicker)" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="24" font-weight="600" letter-spacing="6">AI MEMORY UNDER HUMAN CONTROL</text>
     <text x="440" y="300" style="fill:var(--ink)" font-size="42" font-weight="600">Everyone is building the intelligence.</text>
     <text x="440" y="352" style="fill:var(--accent)" font-size="42" font-weight="600">We build the relationship.</text>
     <text x="444" y="404" style="fill:var(--dim)" font-size="26">The memory that makes an AI actually know you. On your machine. Yours to read.</text>
