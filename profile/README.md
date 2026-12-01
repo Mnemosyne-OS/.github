@@ -98,7 +98,8 @@ time.
 
 | 🇬🇧 English | 🇫🇷 Français | 🇪🇸 Español |
 |---|---|---|
-| Every episode and demo on the **[Mnemosyne OS channel](https://www.youtube.com/@Mnemosyne-OS)**. | Le making-of et les démos sur **[YakaDevLab](https://www.youtube.com/@yakadevlab)**, la chaîne du créateur. | La instalación paso a paso: **[Guía para instalar Mnemosyne OS](https://youtu.be/C2K-Wv43zTY)**. |
+| [<img src="https://i.ytimg.com/vi/gOi-PVPP_XE/hqdefault.jpg" width="100%" alt="Introduction to Mnemosyne OS, in English">](https://www.youtube.com/@Mnemosyne-OS) | [<img src="https://i.ytimg.com/vi/kXiIzFbBBgs/hqdefault.jpg" width="100%" alt="Mnemosyne OS en français, sur YakaDevLab">](https://youtu.be/kXiIzFbBBgs) | [<img src="https://i.ytimg.com/vi/C2K-Wv43zTY/hqdefault.jpg" width="100%" alt="Guía paso a paso para instalar Mnemosyne OS">](https://youtu.be/C2K-Wv43zTY) |
+| Every episode and demo on the **[Mnemosyne OS channel](https://www.youtube.com/@Mnemosyne-OS)**. | **[▶ La vidéo en français](https://youtu.be/kXiIzFbBBgs)**, puis le making-of et les démos sur **[YakaDevLab](https://www.youtube.com/@yakadevlab)**, la chaîne du créateur. | La instalación paso a paso: **[Guía para instalar Mnemosyne OS](https://youtu.be/C2K-Wv43zTY)**. |
 
 <h2 id="ide"><img width="100%" alt="03. Your IDE drives it: agents, plugins, skills" src="assets/gen/band-ide.svg"></h2>
 
