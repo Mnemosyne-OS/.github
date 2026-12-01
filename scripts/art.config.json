@@ -2,7 +2,7 @@
  "$comment": "Copy deck for gen-art.mjs. Edit this file, never the script. Every entry is rendered twice, once per theme, into profile/assets/gen/<name>-light.svg and -dark.svg. Text is live SVG text rendered with the visitor's system fonts, so keep display lines short: the layouts carry about 25% slack and nothing is boxed tight around a string.",
  "hero": {
   "wordmark": "MNEMOSYNE OS",
-  "kicker": "THE SOVEREIGN MEMORY OS",
+  "kicker": "AI MEMORY UNDER HUMAN CONTROL",
   "line1": "Everyone is building the intelligence.",
   "line2": "We build the relationship.",
   "sub": "The memory that makes an AI actually know you. On your machine. Yours to read."
@@ -12,22 +12,22 @@
    {
     "value": "77.1%",
     "label": [
-     "holdout LongMemEval-M",
+     "LongMemEval-M holdout",
      "local search, cloud answers"
     ]
    },
    {
-    "value": "~480",
+    "value": "40+ APPS",
     "label": [
-     "distractor sessions",
-     "per question"
+     "in MnemoHub, with",
+     "the Memory Packs"
     ]
    },
    {
     "value": "100% LOCAL",
     "label": [
-     "your memory never leaves",
-     "your machine"
+     "with a local model,",
+     "nothing leaves your PC"
     ]
    },
    {
@@ -41,40 +41,40 @@
  },
  "bands": [
   {
-   "file": "band-build",
+   "file": "band-what",
    "index": "01",
-   "title": "WHAT WE BUILD",
-   "meta": "an assistant that remembers you"
-  },
-  {
-   "file": "band-goal",
-   "index": "02",
-   "title": "THE GOAL",
+   "title": "WHAT IT IS",
    "meta": "the relationship layer"
   },
   {
-   "file": "band-today",
+   "file": "band-watch",
+   "index": "02",
+   "title": "WATCH",
+   "meta": "in English, French, Spanish"
+  },
+  {
+   "file": "band-ide",
    "index": "03",
-   "title": "TODAY",
-   "meta": "what it does now"
+   "title": "YOUR IDE DRIVES IT",
+   "meta": "agents, plugins, skills"
   },
   {
-   "file": "band-memory",
+   "file": "band-apps",
    "index": "04",
-   "title": "MEMORY CARTRIDGES",
-   "meta": "public knowledge, in your memory"
+   "title": "APPS & MEMORY PACKS",
+   "meta": "40+ in MnemoHub"
   },
   {
-   "file": "band-org",
+   "file": "band-company",
    "index": "05",
-   "title": "THE ORGANIZATION",
-   "meta": "48 public repositories"
+   "title": "FOR COMPANIES",
+   "meta": "headless, in your network"
   },
   {
-   "file": "band-psyche",
+   "file": "band-opencore",
    "index": "06",
-   "title": "PSYCHE",
-   "meta": "the soul engine"
+   "title": "OPEN CORE",
+   "meta": "what is open, what is sealed"
   },
   {
    "file": "band-proof",
@@ -92,7 +92,7 @@
    "file": "band-lives",
    "index": "09",
    "title": "WHERE IT LIVES",
-   "meta": "the official addresses"
+   "meta": "55 public repositories"
   }
  ],
  "closer": {
@@ -160,5 +160,42 @@
    "sigil": "plus",
    "cta": true
   }
- ]
+ ],
+ "orbit": {
+  "core": [
+   "RESONANCE",
+   "ENGINE"
+  ],
+  "coreNote": "sealed",
+  "ring": "MNEMOSYNE OS",
+  "left": [
+   {
+    "name": "YOUR VAULTS",
+    "sub": "your files, on your disk"
+   },
+   {
+    "name": "MEMORY PACKS",
+    "sub": "public knowledge, sourced"
+   },
+   {
+    "name": "APPS",
+    "sub": "40+ in MnemoHub"
+   }
+  ],
+  "right": [
+   {
+    "name": "YOUR IDE AGENT",
+    "sub": "Claude Code · Cursor · Codex"
+   },
+   {
+    "name": "SDK · CLI · MCP",
+    "sub": "MIT, on npm"
+   },
+   {
+    "name": "COMPANY SERVER",
+    "sub": "headless, in your network"
+   }
+  ],
+  "caption": "The engine in the middle is sealed. The tools you build with are MIT."
+ }
 }

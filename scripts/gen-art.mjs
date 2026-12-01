@@ -266,6 +266,68 @@ function closer(copy) {
 `;
 }
 
+// ── The open-core orbit ─────────────────────────────────────────────────────
+// The sealed engine in the middle, the OS as a ring around it, and the six
+// things that plug into it as panels on both sides. Panels are 380 wide for
+// sub-lines of ~28 characters at 22px, which leaves the usual slack.
+function orbit(copy) {
+  const W = 1600;
+  const H = 660;
+  const CX = W / 2;
+  const CY = 310;
+  const RX = 290;
+  const RY = 210;
+  const PW = 380;
+  const PH = 104;
+  const ROWS = [118, 258, 398];
+  const g = ground(W, H, 50);
+
+  const panel = (item, i, side) => {
+    const x = side === 'left' ? 40 : W - 40 - PW;
+    const y = ROWS[i];
+    const cy = y + PH / 2;
+    const inner = side === 'left' ? x + PW : x;
+    // Where the connector meets the ring, on the ring's own ellipse at this height.
+    const dy = (cy - CY) / RY;
+    const dx = RX * Math.sqrt(Math.max(0, 1 - dy * dy));
+    const ringX = side === 'left' ? CX - dx : CX + dx;
+    const tx = x + 28;
+    return `<path d="M${inner} ${cy} L${ringX.toFixed(1)} ${cy}" style="stroke:var(--accent);opacity:0.45" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <circle cx="${ringX.toFixed(1)}" cy="${cy}" r="6" style="fill:var(--accent)"/>
+    <rect x="${x}" y="${y}" width="${PW}" height="${PH}" rx="8" style="fill:var(--panel);stroke:var(--edge)" stroke-width="1.5"/>
+    <text x="${tx}" y="${y + 44}" style="fill:var(--ink)" font-family="${MONO}" font-size="26" font-weight="600" letter-spacing="2">${esc(item.name)}</text>
+    <text x="${tx}" y="${y + 80}" style="fill:var(--dim)" font-family="${SANS}" font-size="22">${esc(item.sub)}</text>`;
+  };
+
+  const alt = `${copy.core.join(' ')}, ${copy.coreNote}, inside ${copy.ring}. Around it: ${[
+    ...copy.left,
+    ...copy.right,
+  ]
+    .map((p) => `${p.name.toLowerCase()} (${p.sub})`)
+    .join(', ')}. ${copy.caption}`;
+
+  return `${open(W, H, alt)}
+  <defs>${g.defs}${MARK_DEFS}</defs>
+  ${g.fill}
+  ${hair(0, 0, W)}
+  ${hair(0, H - 1.5, W)}
+  <ellipse cx="${CX}" cy="${CY}" rx="${RX}" ry="${RY}" fill="none" style="stroke:var(--accent);opacity:0.55" stroke-width="2"/>
+  <rect x="${CX - 130}" y="${CY - RY - 20}" width="260" height="40" rx="20" style="fill:var(--bg2);stroke:var(--accent)" stroke-width="1.5"/>
+  <text x="${CX}" y="${CY - RY + 9}" text-anchor="middle" style="fill:var(--accent)" font-family="${MONO}" font-size="22" font-weight="600" letter-spacing="4">${esc(copy.ring)}</text>
+  <circle cx="${CX}" cy="${CY}" r="132" style="fill:var(--bg3);stroke:var(--edge)" stroke-width="2" stroke-dasharray="10 8"/>
+  ${markGroup({ cx: CX, cy: CY - 46, width: 96 })}
+  <g font-family="${MONO}" text-anchor="middle">
+    <text x="${CX}" y="${CY + 18}" style="fill:var(--ink)" font-size="24" font-weight="600" letter-spacing="3">${esc(copy.core[0])}</text>
+    <text x="${CX}" y="${CY + 50}" style="fill:var(--ink)" font-size="24" font-weight="600" letter-spacing="3">${esc(copy.core[1])}</text>
+    <text x="${CX}" y="${CY + 86}" style="fill:var(--dim)" font-size="20" letter-spacing="3">${esc(copy.coreNote)}</text>
+  </g>
+  ${copy.left.map((p, i) => panel(p, i, 'left')).join('\n  ')}
+  ${copy.right.map((p, i) => panel(p, i, 'right')).join('\n  ')}
+  <text x="${CX}" y="${H - 40}" text-anchor="middle" style="fill:var(--dim)" font-family="${SANS}" font-size="26">${esc(copy.caption)}</text>
+</svg>
+`;
+}
+
 // ── Cartridge cards ─────────────────────────────────────────────────────────
 /** Line art in a 64x64 box centred on (0,0). Primitives only: these have to read at 200px wide. */
 function sigil(kind) {
@@ -343,6 +405,7 @@ const pieces = [
   ['hero', hero, config.hero],
   ['strip-numbers', strip, config.strip],
   ['closer', closer, config.closer],
+  ['open-core', orbit, config.orbit],
   ...config.bands.map((b) => [b.file, band, b]),
   ...config.cards.map((c) => [c.file, card, c]),
 ];

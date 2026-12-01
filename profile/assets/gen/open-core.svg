@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 660" width="1600" height="660" role="img" aria-label="RESONANCE ENGINE, sealed, inside MNEMOSYNE OS. Around it: your vaults (your files, on your disk), memory packs (public knowledge, sourced), apps (40+ in MnemoHub), your ide agent (Claude Code · Cursor · Codex), sdk · cli · mcp (MIT, on npm), company server (headless, in your network). The engine in the middle is sealed. The tools you build with are MIT.">
+  <title>RESONANCE ENGINE, sealed, inside MNEMOSYNE OS. Around it: your vaults (your files, on your disk), memory packs (public knowledge, sourced), apps (40+ in MnemoHub), your ide agent (Claude Code · Cursor · Codex), sdk · cli · mcp (MIT, on npm), company server (headless, in your network). The engine in the middle is sealed. The tools you build with are MIT.</title>
+  <style>
+    :root {
+      --bg1:#16161D; --bg2:#0E0E13; --bg3:#07070A;
+      --bloom:#7C4DFF; --bloomA:0.26; --tint:#A98BFF; --tintA:0.10;
+      --ink:#F4F1FA; --dim:#8E88A0; --accent:#A98BFF; --kicker:#A98BFF;
+      --hair:rgba(255,255,255,0.08); --panel:rgba(255,255,255,0.04); --edge:rgba(255,255,255,0.10);
+      --stars:0.16;
+      --m1:#7B5EA7; --m2:#A98BFF; --m3:#E4D6FF; --casing:#291F49; --glow:0.5;
+    }
+  </style>
+  <defs><linearGradient id="plate" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0%" style="stop-color:var(--bg1)"/><stop offset="55%" style="stop-color:var(--bg2)"/><stop offset="100%" style="stop-color:var(--bg3)"/>
+    </linearGradient>
+    <radialGradient id="bloom" cx="50%" cy="50%" r="46%">
+      <stop offset="0%" style="stop-color:var(--bloom);stop-opacity:var(--bloomA)"/>
+      <stop offset="55%" style="stop-color:var(--bloom);stop-opacity:calc(var(--bloomA) * 0.27)"/>
+      <stop offset="100%" style="stop-color:var(--bloom);stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="tint" cx="84%" cy="14%" r="46%">
+      <stop offset="0%" style="stop-color:var(--tint);stop-opacity:var(--tintA)"/>
+      <stop offset="100%" style="stop-color:var(--tint);stop-opacity:0"/>
+    </radialGradient><linearGradient id="flow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" style="stop-color:var(--m1)"/><stop offset="45%" style="stop-color:var(--m2)"/><stop offset="100%" style="stop-color:var(--m3)"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-160%" width="220%" height="420%">
+      <feGaussianBlur stdDeviation="1.418"/>
+    </filter></defs>
+  <rect width="1600" height="660" fill="url(#plate)"/>
+  <rect width="1600" height="660" fill="url(#bloom)"/>
+  <rect width="1600" height="660" fill="url(#tint)"/>
+  <rect x="0" y="0" width="1600" height="1.5" style="fill:var(--hair)"/>
+  <rect x="0" y="658.5" width="1600" height="1.5" style="fill:var(--hair)"/>
+  <ellipse cx="800" cy="310" rx="290" ry="210" fill="none" style="stroke:var(--accent);opacity:0.55" stroke-width="2"/>
+  <rect x="670" y="80" width="260" height="40" rx="20" style="fill:var(--bg2);stroke:var(--accent)" stroke-width="1.5"/>
+  <text x="800" y="109" text-anchor="middle" style="fill:var(--accent)" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="22" font-weight="600" letter-spacing="4">MNEMOSYNE OS</text>
+  <circle cx="800" cy="310" r="132" style="fill:var(--bg3);stroke:var(--edge)" stroke-width="2" stroke-dasharray="10 8"/>
+  <g transform="translate(800 264) scale(1.7142857142857142) translate(-60 -32)">
+    <g filter="url(#glow)" style="opacity:var(--glow)">
+      <path d="M32 32 C32 18 46 18 60 32 C74 46 88 46 88 32 C88 18 74 18 60 32 C46 46 32 46 32 32 Z" fill="none" stroke="url(#flow)" stroke-width="5.848" stroke-linecap="round"/>
+    </g>
+    <path d="M32 32 C32 18 46 18 60 32 C74 46 88 46 88 32 C88 18 74 18 60 32 C46 46 32 46 32 32 Z" fill="none" stroke="url(#flow)" stroke-width="5.848" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M32 32 C32 18 46 18 60 32 C74 46 88 46 88 32 C88 18 74 18 60 32 C46 46 32 46 32 32 Z" fill="none" style="stroke:var(--casing)" stroke-width="8.860" stroke-linecap="butt"
+          pathLength="300" stroke-dasharray="14 286" stroke-dashoffset="-218"/>
+    <path d="M32 32 C32 18 46 18 60 32 C74 46 88 46 88 32 C88 18 74 18 60 32 C46 46 32 46 32 32 Z" fill="none" stroke="url(#flow)" stroke-width="5.848" stroke-linecap="round"
+          pathLength="300" stroke-dasharray="14 286" stroke-dashoffset="-218"/>
+  </g>
+  <g font-family="ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" text-anchor="middle">
+    <text x="800" y="328" style="fill:var(--ink)" font-size="24" font-weight="600" letter-spacing="3">RESONANCE</text>
+    <text x="800" y="360" style="fill:var(--ink)" font-size="24" font-weight="600" letter-spacing="3">ENGINE</text>
+    <text x="800" y="396" style="fill:var(--dim)" font-size="20" letter-spacing="3">sealed</text>
+  </g>
+  <path d="M420 170 L583.8 170" style="stroke:var(--accent);opacity:0.45" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <circle cx="583.8" cy="170" r="6" style="fill:var(--accent)"/>
+    <rect x="40" y="118" width="380" height="104" rx="8" style="fill:var(--panel);stroke:var(--edge)" stroke-width="1.5"/>
+    <text x="68" y="162" style="fill:var(--ink)" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="26" font-weight="600" letter-spacing="2">YOUR VAULTS</text>
+    <text x="68" y="198" style="fill:var(--dim)" font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22">your files, on your disk</text>
+  <path d="M420 310 L510.0 310" style="stroke:var(--accent);opacity:0.45" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <circle cx="510.0" cy="310" r="6" style="fill:var(--accent)"/>
+    <rect x="40" y="258" width="380" height="104" rx="8" style="fill:var(--panel);stroke:var(--edge)" stroke-width="1.5"/>
+    <text x="68" y="302" style="fill:var(--ink)" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="26" font-weight="600" letter-spacing="2">MEMORY PACKS</text>
+    <text x="68" y="338" style="fill:var(--dim)" font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22">public knowledge, sourced</text>
+  <path d="M420 450 L583.8 450" style="stroke:var(--accent);opacity:0.45" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <circle cx="583.8" cy="450" r="6" style="fill:var(--accent)"/>
+    <rect x="40" y="398" width="380" height="104" rx="8" style="fill:var(--panel);stroke:var(--edge)" stroke-width="1.5"/>
+    <text x="68" y="442" style="fill:var(--ink)" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="26" font-weight="600" letter-spacing="2">APPS</text>
+    <text x="68" y="478" style="fill:var(--dim)" font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22">40+ in MnemoHub</text>
+  <path d="M1180 170 L1016.2 170" style="stroke:var(--accent);opacity:0.45" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <circle cx="1016.2" cy="170" r="6" style="fill:var(--accent)"/>
+    <rect x="1180" y="118" width="380" height="104" rx="8" style="fill:var(--panel);stroke:var(--edge)" stroke-width="1.5"/>
+    <text x="1208" y="162" style="fill:var(--ink)" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="26" font-weight="600" letter-spacing="2">YOUR IDE AGENT</text>
+    <text x="1208" y="198" style="fill:var(--dim)" font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22">Claude Code · Cursor · Codex</text>
+  <path d="M1180 310 L1090.0 310" style="stroke:var(--accent);opacity:0.45" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <circle cx="1090.0" cy="310" r="6" style="fill:var(--accent)"/>
+    <rect x="1180" y="258" width="380" height="104" rx="8" style="fill:var(--panel);stroke:var(--edge)" stroke-width="1.5"/>
+    <text x="1208" y="302" style="fill:var(--ink)" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="26" font-weight="600" letter-spacing="2">SDK · CLI · MCP</text>
+    <text x="1208" y="338" style="fill:var(--dim)" font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22">MIT, on npm</text>
+  <path d="M1180 450 L1016.2 450" style="stroke:var(--accent);opacity:0.45" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>
+    <circle cx="1016.2" cy="450" r="6" style="fill:var(--accent)"/>
+    <rect x="1180" y="398" width="380" height="104" rx="8" style="fill:var(--panel);stroke:var(--edge)" stroke-width="1.5"/>
+    <text x="1208" y="442" style="fill:var(--ink)" font-family="ui-monospace, 'Cascadia Mono', Consolas, 'SF Mono', Menlo, monospace" font-size="26" font-weight="600" letter-spacing="2">COMPANY SERVER</text>
+    <text x="1208" y="478" style="fill:var(--dim)" font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="22">headless, in your network</text>
+  <text x="800" y="620" text-anchor="middle" style="fill:var(--dim)" font-family="'Segoe UI', Inter, system-ui, -apple-system, Helvetica, Arial, sans-serif" font-size="26">The engine in the middle is sealed. The tools you build with are MIT.</text>
+</svg>
