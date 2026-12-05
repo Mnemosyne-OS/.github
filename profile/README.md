@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-[![Download Mnemosyne OS](https://img.shields.io/badge/Download-Mnemosyne_OS_v2.4.0-111827?style=for-the-badge&logo=github)](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS/releases/latest)
+[![Download Mnemosyne OS](https://img.shields.io/badge/Download-Mnemosyne_OS_v2.4.5-111827?style=for-the-badge&logo=github)](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS/releases/latest)
 [![Documentation](https://img.shields.io/badge/📖_Read_the_guide-docs.mnemosyne--os.io-8b5cf6?style=for-the-badge&labelColor=0b1120)](https://docs.mnemosyne-os.io)
 [![Videos](https://img.shields.io/badge/▶_Watch-YouTube-ff0033?style=for-the-badge&labelColor=0b1120)](https://www.youtube.com/@Mnemosyne-OS)
 
@@ -244,8 +244,8 @@ then query that memory over HTTP or MCP.
   verify.
 - You run it yourself, or a partner installs and maintains it.
 
-The desktop app will show the server's spaces next to its own vaults, from
-the release after 2.4.0.
+The desktop app shows the server's spaces next to its own vaults, since
+2.4.5.
 **[→ Talk to us](https://mnemosyne-os.com)**
 
 <h2 id="open-core"><img width="100%" alt="06. Open core, what is open and what is sealed" src="assets/gen/band-opencore.svg"></h2>
